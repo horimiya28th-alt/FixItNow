@@ -25,8 +25,16 @@
         </button>
         <div class="collapse navbar-collapse" id="nav">
             <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="{{ route('services.index') }}">Browse services</a></li>
                 @auth
                     <li class="nav-item"><a class="nav-link" href="{{ route('dashboard') }}">Dashboard</a></li>
+                    @if(auth()->user()->hasRole('customer'))
+                        <li class="nav-item"><a class="nav-link" href="{{ route('bookings.index') }}">My bookings</a></li>
+                    @endif
+                    @if(auth()->user()->hasRole('provider'))
+                        <li class="nav-item"><a class="nav-link" href="{{ route('provider.requests') }}">Job requests</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{{ route('provider.services.index') }}">My services</a></li>
+                    @endif
                     @if(auth()->user()->hasRole('admin'))
                         <li class="nav-item"><a class="nav-link" href="{{ route('admin.users') }}">Users and roles</a></li>
                     @endif
@@ -58,6 +66,9 @@
     @endif
     @if($errors->has('users'))
         <div class="alert alert-danger" role="alert">{{ $errors->first('users') }}</div>
+    @endif
+    @if($errors->has('booking'))
+        <div class="alert alert-danger" role="alert">{{ $errors->first('booking') }}</div>
     @endif
     @yield('content')
 </main>

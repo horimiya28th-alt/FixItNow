@@ -19,7 +19,9 @@
   </div></div></div>
   <div class="col-md-6"><div class="card h-100"><div class="card-body">
     <h2 class="h5">Services and jobs</h2>
-    <p class="text-muted mb-0">Service listings and incoming bookings arrive in the next increments.</p>
+    <p class="text-muted">Publish your services and respond to booking requests.</p>
+    <a href="{{ route('provider.services.index') }}" class="btn btn-primary btn-sm">My services</a>
+    <a href="{{ route('provider.requests') }}" class="btn btn-outline-primary btn-sm">Job requests</a>
   </div></div></div>
 </div>
 @endsection

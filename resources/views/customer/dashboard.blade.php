@@ -12,7 +12,9 @@
   </div></div></div>
   <div class="col-md-6"><div class="card h-100"><div class="card-body">
     <h2 class="h5">My bookings</h2>
-    <p class="text-muted mb-0">Booking and payment features arrive in the next increments.</p>
+    <p class="text-muted">Find a service, request a time slot, and track your bookings.</p>
+    <a href="{{ route('services.index') }}" class="btn btn-primary btn-sm">Book a service</a>
+    <a href="{{ route('bookings.index') }}" class="btn btn-outline-primary btn-sm">View my bookings</a>
   </div></div></div>
 </div>
 @endsection
