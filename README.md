@@ -49,3 +49,4 @@ Stack: Laravel 11 (PHP 8.3), MySQL 8, Blade + Bootstrap 5 (CDN).
 | Provider verification (Pending/Verified/Rejected) | Admin/UserController::verifyProvider, admin/dashboard.blade.php |
 | Models and tables                                 | User, ProviderProfile, ServiceCategory, Service + migrations |
 | Admin and test accounts                           | AdminSeeder, DemoSeeder |
+- Registration: Customer or Provider, bcrypt passwords, unique lower-case email.
