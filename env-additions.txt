@@ -1,0 +1,19 @@
+# ---- Add or change these lines in your .env ----
+APP_NAME=FixItNow
+APP_URL=http://127.0.0.1:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=fixitnow
+DB_USERNAME=root
+DB_PASSWORD=
+
+BCRYPT_ROUNDS=12
+
+SESSION_DRIVER=database
+SESSION_LIFETIME=120
+SESSION_SECURE_COOKIE=false   # set to true in production (HTTPS)
+
+SEED_ADMIN_EMAIL=admin@fixitnow.test
+SEED_ADMIN_PASSWORD=FixAdmin#2026
