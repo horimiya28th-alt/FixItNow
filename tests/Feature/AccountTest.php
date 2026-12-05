@@ -65,10 +65,13 @@ class AccountTest extends TestCase
         $r1 = $this->post('/login', ['email' => 'a@example.com', 'password' => 'Wrong#123']);
         $r2 = $this->post('/login', ['email' => 'nobody@example.com', 'password' => 'Wrong#123']);
 
-        $this->assertSame(
-            session()->get('errors')->first('email'),
-            'Invalid email or password.'
-        );
+        $r1 = $this->post('/login', ['email' => 'a@example.com', 'password' => 'Wrong#123']);
+$r2 = $this->post('/login', ['email' => 'nobody@example.com', 'password' => 'Wrong#123']);
+
+$r1->assertSessionHasErrors(['email' => 'Invalid email or password.']);
+$r2->assertSessionHasErrors(['email' => 'Invalid email or password.']);
+$this->assertGuest();
+
         $r1->assertSessionHasErrors(['email' => 'Invalid email or password.']);
         $r2->assertSessionHasErrors(['email' => 'Invalid email or password.']);
         $this->assertGuest();
