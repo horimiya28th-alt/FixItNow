@@ -52,3 +52,5 @@ Stack: Laravel 11 (PHP 8.3), MySQL 8, Blade + Bootstrap 5 (CDN).
 - Registration: Customer or Provider, bcrypt passwords, unique lower-case email.
 - Login: generic error, 5 failed attempts lock the account for 10 minutes.
 - Roles: Customer, Provider and Admin dashboards enforced by role middleware.
+- Profile: edit name, phone and email alerts. Providers also edit business name and service area.
+- Password change: requires the current password and a strong new password.
